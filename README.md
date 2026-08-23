@@ -27,8 +27,8 @@ Sistema inteligente de análise de exercícios físicos utilizando **Visão Comp
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/SeuUsuario/NomeDoRepositorio.git
-   cd NomeDoRepositorio
+   git clone https://github.com/CaioFLT/Agachamentos.git
+   cd Agachamentos
    ```
 
 2. Crie e ative um ambiente virtual (`venv`):
