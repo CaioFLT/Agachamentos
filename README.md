@@ -1,20 +1,20 @@
-# 🏋️‍♂️ Análise de Agachamento com Visão Computacional
+#  Análise de Agachamento com Visão Computacional
 
 Sistema inteligente de análise de exercícios físicos utilizando **Visão Computacional** e **Machine Learning** com **MediaPipe Pose** e **OpenCV**. O programa monitora a postura do atleta pela webcam em tempo real, valida a profundidade dos agachamentos, conta repetições e mantém um histórico e ranking de desempenho.
 
 ---
 
-### ✨ Funcionalidades
+###  Funcionalidades
 
-* 🎯 **Detecção de Postura em Tempo Real:** Mapeamento dos pontos corporais (ombros, quadris, joelhos e tornozelos) com MediaPipe Pose.
-* 📏 **Cálculo de Ângulo:** Cálculo geométrico do ângulo de flexão do joelho.
-* 📊 **Validação de Profundidade:** Identificação da profundidade do agachamento com feedback visual ao vivo.
-* 📋 **Histórico de Desempenho:** Salvamento automático das sessões no arquivo `historico.csv`.
-* 🏆 **Ranking de Atletas:** Ranking ao vivo comparando a contagem de repetições e profundidade dos atletas registrados.
+*  **Detecção de Postura em Tempo Real:** Mapeamento dos pontos corporais (ombros, quadris, joelhos e tornozelos) com MediaPipe Pose.
+*  **Cálculo de Ângulo:** Cálculo geométrico do ângulo de flexão do joelho.
+*  **Validação de Profundidade:** Identificação da profundidade do agachamento com feedback visual ao vivo.
+*  **Histórico de Desempenho:** Salvamento automático das sessões no arquivo `historico.csv`.
+*  **Ranking de Atletas:** Ranking ao vivo comparando a contagem de repetições e profundidade dos atletas registrados.
 
 ---
 
-### 🛠️ Tecnologias Utilizadas
+###  Tecnologias Utilizadas
 
 * **Linguagem:** Python 3
 * **Visão Computacional:** OpenCV (`opencv-python`)
@@ -23,7 +23,7 @@ Sistema inteligente de análise de exercícios físicos utilizando **Visão Comp
 
 ---
 
-### 🚀 Como Executar o Projeto
+###  Como Executar o Projeto
 
 1. Clone o repositório:
    ```bash
@@ -52,7 +52,7 @@ Sistema inteligente de análise de exercícios físicos utilizando **Visão Comp
 
 ---
 
-### 🎮 Comandos do Teclado
+###  Comandos do Teclado
 
 | Tecla | Ação |
 | :--- | :--- |
